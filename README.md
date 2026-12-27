@@ -6,6 +6,10 @@ that shows web pages, on the addresses Twitch accepts (see below).
 
 This is an alpha.
 
+**Known in this version:** in Emkay the player doesn't start by itself yet: Twitch only lets it when nothing at all is over it. Press its play
+button. Emkay's round buttons also lie over its corner, which Twitch doesn't want; that is being changed in
+[ovos-gui-web](https://github.com/emkay-voice/ovos-gui-web).
+
 ## Turn it on
 
 It is off until you have read Twitch's conditions and turned it on in the control panel (Television). In short: only Twitch's own player,
