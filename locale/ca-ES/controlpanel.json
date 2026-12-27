@@ -1,0 +1,20 @@
+{
+ "tv_twitch.title": "Twitch a la tele",
+ "tv_twitch.mine": "Canals que segueixes",
+ "tv_twitch.remove": "Treu",
+ "tv_twitch.follow": "Segueix un canal",
+ "tv_twitch.add": "Afegeix",
+ "tv_twitch.link": "Enllaç",
+ "tv_twitch.name": "Nom, tal com el diràs",
+ "tv_twitch.bad": "Això no és un enllaç de Twitch.",
+ "tv_twitch.there": "Aquest ja el segueixes.",
+ "tv_twitch.says": "Al camp hi ha com més pots anomenar el canal, separat per comes. Si l'Emkay sent malament un nom, escriu-lo com l'ha sentit.",
+ "tv_twitch.says_save": "Desa els noms",
+ "tv_twitch.no_name": "Posa un nom al canal.",
+ "tv_twitch.intro": "Segueix un canal de Twitch i mira'l en directe. Es mostra al reproductor de Twitch, així que és Twitch qui decideix sobre els anuncis i qui veu l'adreça d'internet del dispositiu. Quan un canal no emet en directe, el reproductor ho diu. L'Emkay no comprova si un canal és adequat per a infants.",
+ "tv_twitch.link_hint": "El nom o l'adreça del canal, una de les seves emissions passades o una col·lecció.",
+ "tv_twitch.where": "On es mostra la tele",
+ "tv_twitch.site": "L'adreça del teu Emkay o de Home Assistant",
+ "tv_twitch.site_hint": "Twitch només funciona als llocs que se li indiquen. L'Emkay en un navegador i la pantalla pròpia d'un dispositiu ja es coneixen. Una adreça només amb números, o amb un port, no funciona.",
+ "tv_twitch.site_bad": "Twitch no es pot mostrar allà: cal un nom i https, sense port."
+}

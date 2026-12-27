@@ -1,0 +1,20 @@
+{
+ "tv_twitch.title": "Twitch telebistan",
+ "tv_twitch.mine": "Jarraitzen dituzun kanalak",
+ "tv_twitch.remove": "Kendu",
+ "tv_twitch.follow": "Jarraitu kanal bat",
+ "tv_twitch.add": "Gehitu",
+ "tv_twitch.link": "Esteka",
+ "tv_twitch.name": "Izena, esango duzun bezala",
+ "tv_twitch.bad": "Hori ez da Twitcheko esteka bat.",
+ "tv_twitch.there": "Hori dagoeneko jarraitzen duzu.",
+ "tv_twitch.says": "Eremuan kanalari beste nola dei diezaiokezun dago, komaz bereizita. Emkayk izen bat gaizki entzuten badu, idatzi Emkayk entzun duen bezala.",
+ "tv_twitch.says_save": "Gorde izenak",
+ "tv_twitch.no_name": "Jarri izen bat kanalari.",
+ "tv_twitch.intro": "Jarraitu Twitcheko kanal bat, eta ikusi zuzenean. Twitchen erreproduzigailuan erakusten da; beraz, Twitchek erabakitzen du iragarkiei buruz eta hark ikusten du gailuaren interneteko helbidea. Kanala zuzenean ez dagoenean, erreproduzigailuak esaten du. Emkayk ez du egiaztatzen kanal bat haurrentzat egokia den.",
+ "tv_twitch.link_hint": "Kanalaren izena edo helbidea, lehengo emankizun bat edo bilduma bat.",
+ "tv_twitch.where": "Telebista non erakusten den",
+ "tv_twitch.site": "Zure Emkayren edo Home Assistanten helbidea",
+ "tv_twitch.site_hint": "Twitchek esaten zaizkion guneetan bakarrik funtzionatzen du. Emkay nabigatzailean eta gailuaren pantaila bera ezagunak dira jada. Zenbakiz bakarrik osatutako helbideak, edo ataka dutenek, ez dute balio.",
+ "tv_twitch.site_bad": "Twitch ezin da han erakutsi: izena eta https behar ditu, atakarik gabe."
+}

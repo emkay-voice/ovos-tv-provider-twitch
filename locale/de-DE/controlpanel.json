@@ -1,0 +1,20 @@
+{
+ "tv_twitch.title": "Twitch im Fernseher",
+ "tv_twitch.mine": "Kanäle, denen du folgst",
+ "tv_twitch.remove": "Entfernen",
+ "tv_twitch.follow": "Einem Kanal folgen",
+ "tv_twitch.add": "Hinzufügen",
+ "tv_twitch.link": "Link",
+ "tv_twitch.name": "Name, wie du ihn sagen willst",
+ "tv_twitch.bad": "Das ist kein Link zu Twitch.",
+ "tv_twitch.there": "Dem folgst du schon.",
+ "tv_twitch.says": "Im Feld steht, wie du den Sender auch nennen kannst, durch Kommas getrennt. Versteht Emkay einen Namen falsch, schreib ihn so, wie Emkay ihn gehört hat.",
+ "tv_twitch.says_save": "Namen speichern",
+ "tv_twitch.no_name": "Gib dem Kanal einen Namen.",
+ "tv_twitch.intro": "Folge einem Twitch-Kanal und sieh ihn live. Er läuft im Player von Twitch, also entscheidet Twitch über Werbung und sieht die Internetadresse des Geräts. Ist ein Kanal nicht live, sagt das der Player. Emkay prüft nicht, ob ein Kanal für Kinder geeignet ist.",
+ "tv_twitch.link_hint": "Name oder Adresse des Kanals, eine frühere Sendung oder eine Sammlung.",
+ "tv_twitch.where": "Wo der Fernseher gezeigt wird",
+ "tv_twitch.site": "Die Adresse deines Emkay oder Home Assistant",
+ "tv_twitch.site_hint": "Twitch spielt nur auf Seiten, die ihm genannt werden. Emkay im Browser und der eigene Bildschirm eines Geräts sind schon bekannt. Eine Adresse nur aus Zahlen oder mit Port geht nicht.",
+ "tv_twitch.site_bad": "Dort kann Twitch nicht gezeigt werden: Es braucht einen Namen und https, ohne Port."
+}

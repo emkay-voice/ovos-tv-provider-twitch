@@ -1,0 +1,20 @@
+{
+ "tv_twitch.title": "Twitch op tv",
+ "tv_twitch.mine": "Kanalen die je volgt",
+ "tv_twitch.remove": "Verwijderen",
+ "tv_twitch.follow": "Een kanaal volgen",
+ "tv_twitch.add": "Toevoegen",
+ "tv_twitch.link": "Link",
+ "tv_twitch.name": "Naam, zoals je die zegt",
+ "tv_twitch.bad": "Dat is geen link naar Twitch.",
+ "tv_twitch.there": "Die volg je al.",
+ "tv_twitch.says": "In het veld staat hoe je de zender ook kunt noemen, met komma's ertussen. Verstaat Emkay een naam verkeerd, schrijf hem dan zoals Emkay hem hoorde.",
+ "tv_twitch.says_save": "Namen opslaan",
+ "tv_twitch.no_name": "Geef het kanaal een naam.",
+ "tv_twitch.intro": "Volg een Twitch-kanaal en kijk live. Het wordt getoond in de speler van Twitch, dus Twitch beslist over reclame en ziet het internetadres van het apparaat. Als een kanaal niet live is, zegt de speler dat. Emkay controleert niet of een kanaal geschikt is voor kinderen.",
+ "tv_twitch.link_hint": "De naam of het adres van het kanaal, een eerdere uitzending of een collectie.",
+ "tv_twitch.where": "Waar de televisie wordt getoond",
+ "tv_twitch.site": "Het adres van je Emkay of Home Assistant",
+ "tv_twitch.site_hint": "Twitch speelt alleen op sites die het kent. Emkay in een browser en het eigen scherm van een apparaat zijn al bekend. Een adres met alleen cijfers of met een poort werkt niet.",
+ "tv_twitch.site_bad": "Daar kan Twitch niet worden getoond: er is een naam en https nodig, zonder poort."
+}

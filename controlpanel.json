@@ -1,0 +1,77 @@
+{
+ "controlpanel": 1,
+ "id": "tv-twitch",
+ "title": "tv_twitch.title",
+ "group": "screen",
+ "icon": "controlpanel.svg",
+ "bus": "ovos.tv.twitch.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "tv_twitch.intro"
+  },
+  {
+   "type": "list",
+   "heading": "tv_twitch.mine",
+   "query": "ovos.tv.twitch.list",
+   "key": "id",
+   "title": "{name}",
+   "text": "{name}",
+   "actions": [
+    {
+     "label": "tv_twitch.remove",
+     "send": "ovos.tv.twitch.remove"
+    }
+   ],
+   "rename": {
+    "field": "says",
+    "send": "ovos.tv.twitch.says",
+    "max_length": 200,
+    "label": "tv_twitch.says_save"
+   }
+  },
+  {
+   "type": "text",
+   "text": "tv_twitch.says"
+  },
+  {
+   "type": "form",
+   "heading": "tv_twitch.follow",
+   "save": {
+    "send": "ovos.tv.twitch.add",
+    "label": "tv_twitch.add"
+   },
+   "fields": [
+    {
+     "name": "link",
+     "label": "tv_twitch.link",
+     "type": "text",
+     "required": true,
+     "hint": "tv_twitch.link_hint"
+    },
+    {
+     "name": "name",
+     "label": "tv_twitch.name",
+     "type": "text",
+     "required": true
+    }
+   ]
+  },
+  {
+   "type": "form",
+   "heading": "tv_twitch.where",
+   "query": "ovos.tv.twitch.settings",
+   "save": {
+    "send": "ovos.tv.twitch.save"
+   },
+   "fields": [
+    {
+     "name": "site",
+     "label": "tv_twitch.site",
+     "type": "text",
+     "hint": "tv_twitch.site_hint"
+    }
+   ]
+  }
+ ]
+}

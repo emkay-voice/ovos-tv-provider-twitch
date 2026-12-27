@@ -1,0 +1,20 @@
+{
+ "tv_twitch.title": "Twitch på tv",
+ "tv_twitch.mine": "Kanaler du følger",
+ "tv_twitch.remove": "Fjern",
+ "tv_twitch.follow": "Følg en kanal",
+ "tv_twitch.add": "Legg til",
+ "tv_twitch.link": "Lenke",
+ "tv_twitch.name": "Navn, slik du vil si det",
+ "tv_twitch.bad": "Det er ikke en lenke til Twitch.",
+ "tv_twitch.there": "Den følger du allerede.",
+ "tv_twitch.says": "I feltet står hva du også kan kalle kanalen, med komma mellom. Hører Emkay et navn feil, så skriv det slik Emkay hørte det.",
+ "tv_twitch.says_save": "Lagre navn",
+ "tv_twitch.no_name": "Gi kanalen et navn.",
+ "tv_twitch.intro": "Følg en Twitch-kanal, og se den direkte. Den vises i Twitch sin egen avspiller, så det er Twitch som bestemmer over reklamen og ser enhetens internettadresse. Når en kanal ikke sender, sier avspilleren det. Emkay sjekker ikke om en kanal passer for barn.",
+ "tv_twitch.link_hint": "Kanalens navn eller adresse, en av dens tidligere sendinger eller en samling.",
+ "tv_twitch.where": "Hvor fjernsynet vises",
+ "tv_twitch.site": "Adressen til din Emkay eller Home Assistant",
+ "tv_twitch.site_hint": "Twitch spiller bare på sider den har fått vite om. Emkay i en nettleser og en enhets egen skjerm er kjent fra før. En adresse med bare tall eller med en port virker ikke.",
+ "tv_twitch.site_bad": "Twitch kan ikke vises der: det trengs et navn og https, uten port."
+}

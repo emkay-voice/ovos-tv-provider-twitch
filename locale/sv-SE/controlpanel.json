@@ -1,0 +1,20 @@
+{
+ "tv_twitch.title": "Twitch på teve",
+ "tv_twitch.mine": "Kanaler du följer",
+ "tv_twitch.remove": "Ta bort",
+ "tv_twitch.follow": "Följ en kanal",
+ "tv_twitch.add": "Lägg till",
+ "tv_twitch.link": "Länk",
+ "tv_twitch.name": "Namn, som du vill säga det",
+ "tv_twitch.bad": "Det är ingen länk till Twitch.",
+ "tv_twitch.there": "Den följer du redan.",
+ "tv_twitch.says": "I fältet står vad du också kan kalla kanalen, med komma emellan. Hör Emkay ett namn fel, skriv det som Emkay hörde det.",
+ "tv_twitch.says_save": "Spara namn",
+ "tv_twitch.no_name": "Ge kanalen ett namn.",
+ "tv_twitch.intro": "Följ en Twitch-kanal och se den live. Den visas i Twitchs egen spelare, så det är Twitch som bestämmer över reklamen och ser enhetens internetadress. När en kanal inte är live säger spelaren det. Emkay kontrollerar inte om en kanal passar för barn.",
+ "tv_twitch.link_hint": "Kanalens namn eller adress, en av dess tidigare sändningar eller en samling.",
+ "tv_twitch.where": "Var teven visas",
+ "tv_twitch.site": "Adressen till din Emkay eller Home Assistant",
+ "tv_twitch.site_hint": "Twitch spelar bara på sidor som det har fått veta om. Emkay i en webbläsare och en enhets egen skärm är redan kända. En adress med bara siffror eller med en port fungerar inte.",
+ "tv_twitch.site_bad": "Twitch kan inte visas där: det behövs ett namn och https, utan port."
+}

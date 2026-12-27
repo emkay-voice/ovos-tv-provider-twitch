@@ -1,0 +1,38 @@
+# The bus messages this repo sends and hears – read by the Emkay technical manual
+# (emkay.ai/technical-manual), format: github.com/emkay-voice/design/blob/main/guide/bus.md
+
+listens:
+  ovos.tv.twitch.list:
+    does: 'control panel: the channels the user follows'
+    group: read
+    reply: '{items: [{id, name, says}]}'
+  ovos.tv.twitch.add:
+    does: 'control panel: follows a channel, a past broadcast or a collection'
+    group: admin
+    data:
+      link: its address or name
+      name: what to call it
+    reply: '{added: its name} or {error: a label of the page}'
+  ovos.tv.twitch.remove:
+    does: 'control panel: stops following one'
+    group: admin
+    data:
+      id: the channel
+    reply: '{removed}'
+  ovos.tv.twitch.says:
+    does: 'control panel: saves what else a channel can be called'
+    group: admin
+    data:
+      id: the channel
+      says: the names, with commas between them
+    reply: '{saved} or {error: a label of the page}'
+  ovos.tv.twitch.settings:
+    does: 'control panel: where else the television is shown'
+    group: read
+    reply: '{site}'
+  ovos.tv.twitch.save:
+    does: 'control panel: saves it'
+    group: admin
+    data:
+      site: names of sites, with commas between them
+    reply: '{saved} or {error: a label of the page}'
