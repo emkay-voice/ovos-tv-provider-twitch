@@ -57,6 +57,51 @@ So
 - **A phone held upright may be too narrow** for the player. Turn it on its side.
 - **Emkay doesn't ask Twitch who is live.** That takes a registered key.
 
+## Without the control panel
+
+This provider is turned on in the television skill's settings,
+`~/.config/mycroft/skills/ovos-skill-tv.emkay-voice/settings.json`, by its name `twitch` in `accepted`.
+
+First read [What Twitch says](#what-twitch-says) above, with links to its conditions. You must be at least 13. Turning it on
+means you have read and accept them:
+
+```json
+{
+  "accepted": ["twitch"]
+}
+```
+
+OpenVoiceOS makes the file the first time the skill runs: add your line inside its `{ }` and keep the rest. If there already is
+an `accepted`, add the name to its list. Restart OpenVoiceOS afterwards. Take the name out of the list to turn it off again.
+
+Its settings are in the same file, under `providers` → `twitch`:
+
+| Setting | Default | What it does |
+|---|---|---|
+| `channels` | `[]` | The channels you follow: `{"id": …, "name": …, "kind": …, "tw": …}`. `id` is a short name of your own, different for each, and `name` is what you say. `kind` is `"channel"`, `"video"` or `"collection"`, and `tw` is what the link calls it, in small letters for a channel. `says` is a list of what else it may be called, and can be left out |
+| `sites` | `[]` | Up to five other addresses you see Emkay at, without `https://`: `"house.example.org"` |
+
+For example, to follow NASA:
+
+```json
+{
+  "providers": {
+    "twitch": {
+      "channels": [
+        {
+          "id": "nasa",
+          "name": "NASA",
+          "kind": "channel",
+          "tw": "nasa"
+        }
+      ]
+    }
+  }
+}
+```
+
+If there already is a `providers` part, put this provider's part inside it. Restart OpenVoiceOS afterwards.
+
 ## Privacy
 
 Twitch sees the device's internet address and what is played, and may set cookies. Nothing is asked before you turn on a channel. When Emkay
