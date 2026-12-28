@@ -1,0 +1,17 @@
+{
+ "skill_id": "ovos-tv-provider-twitch.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-tv-provider-twitch",
+ "package_name": "ovos-tv-provider-twitch",
+ "pip_spec": "ovos-tv-provider-twitch",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Twitch",
+ "description": "Twitch-Kanäle, denen du folgst, live, im Player von Twitch.",
+ "examples": [],
+ "tags": [
+  "emkay",
+  "television",
+  "tv guide"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-tv-provider-twitch/main/icon.png"
+}
