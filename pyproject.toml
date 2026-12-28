@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ovos-tv-provider-twitch"
-version = "0.1.0a1"
-description = "Twitch channels as television channels for ovos-skill-tv, live, in Twitch's own player. Off until you have read Twitch's conditions."
+version = "0.1.0a2"
+description = "Twitch channels as television channels for ovos-media-provider-tv, live, in Twitch's own player. Off until you have read Twitch's conditions."
 readme = "README.md"
 license = {text = "Apache-2.0"}
 authors = [{name = "emkay-voice"}]
@@ -21,7 +21,7 @@ classifiers = [
     "Topic :: Multimedia :: Sound/Audio :: Speech",
 ]
 dependencies = [
-    "ovos-skill-tv>=0.1.0a14",
+    "ovos-media-provider-tv>=0.1.0a1",
 ]
 
 [project.optional-dependencies]

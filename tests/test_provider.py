@@ -7,7 +7,7 @@ from pathlib import Path
 
 import pytest
 from ovos_bus_client.message import Message
-from ovos_skill_tv.provider import fits
+from ovos_media_provider_tv.provider import fits
 from ovos_utils.fakebus import FakeBus
 
 from ovos_tv_provider_twitch import SITES, TwitchProvider, address, link_of, site_of

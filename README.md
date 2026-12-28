@@ -1,8 +1,10 @@
 # <img src='https://raw.githubusercontent.com/emkay-voice/ovos-tv-provider-twitch/main/icon.png' card_color='#7E57C2' width='50' height='50' style='vertical-align:bottom'/> Twitch on TV
 
 Follow a Twitch channel as a television channel, live, and change channel by voice. A provider for
-[ovos-skill-tv](https://github.com/emkay-voice/ovos-skill-tv). Made for [Emkay](https://emkay.ai), works on any OpenVoiceOS with a screen
+[ovos-media-provider-tv](https://github.com/emkay-voice/ovos-media-provider-tv). Made for [Emkay](https://emkay.ai), works on any OpenVoiceOS with a screen
 that shows web pages, on the addresses Twitch accepts (see below).
+
+"Play …" works with that alone. [ovos-skill-tv](https://github.com/emkay-voice/ovos-skill-tv) adds the rest of a television: "show …", "next channel", what is on, and other rooms.
 
 This is an alpha.
 
@@ -59,8 +61,8 @@ So
 
 ## Without the control panel
 
-This provider is turned on in the television skill's settings,
-`~/.config/mycroft/skills/ovos-skill-tv.emkay-voice/settings.json`, by its name `twitch` in `accepted`.
+This provider is turned on in the television's settings,
+`~/.config/mycroft/media_providers/tv.json`, by its name `twitch` in `accepted`.
 
 First read [What Twitch says](#what-twitch-says) above, with links to its conditions. You must be at least 13. Turning it on
 means you have read and accept them:
@@ -71,7 +73,7 @@ means you have read and accept them:
 }
 ```
 
-OpenVoiceOS makes the file the first time the skill runs: add your line inside its `{ }` and keep the rest. If there already is
+Make the file if it isn't there. If it is, add your line inside its `{ }` and keep the rest. If there already is
 an `accepted`, add the name to its list. Restart OpenVoiceOS afterwards. Take the name out of the list to turn it off again.
 
 Its settings are in the same file, under `providers` → `twitch`:

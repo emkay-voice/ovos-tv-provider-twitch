@@ -12,14 +12,14 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
-"""Twitch channels as television channels for ovos-skill-tv, live. In Twitch's own player, as Twitch offers it for other pages;
+"""Twitch channels as television channels for ovos-media-provider-tv, live. In Twitch's own player, as Twitch offers it for other pages;
 nothing is on top of it or taken out. Off until the user has read Twitch's conditions (`terms`). See README.md."""
 import json
 import re
 from pathlib import Path
 
-from ovos_skill_tv.own import slug
-from ovos_skill_tv.provider import PLAYER, Channel, TVProvider
+from ovos_media_provider_tv.own import slug
+from ovos_media_provider_tv.provider import PLAYER, Channel, TVProvider
 
 BUS = "ovos.tv.twitch."
 PLAYER_PAGE = "https://player.twitch.tv/"
